@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Murilo Rezende</title>
+    <link rel="icon" type="image/png" href="imagens/ABR (1)_251x148.png">
+    <link rel="shortcut icon" type="image/png" href="imagens/ABR (1)_251x148.png">
+    <link rel="apple-touch-icon" href="imagens/ABR (1)_251x148.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="main-container">
+        <!-- Coluna Esquerda - Links -->
+        <div class="left-panel">
+            <div class="content-wrapper">
+                <div class="profile-section">
+                <div class="profile-image">
+                    <img src="imagens/murilo-perfil.jpg" alt="Murilo Rezende" id="profile-img">
+                </div>
+                    <h1 class="profile-name">Murilo Rezende</h1>
+                    <p class="profile-bio">Piloto de Motocross </p>
+                </div>
+
+                <div class="links-section">
+                    <div class="links-grid">
+                        <!-- YouTube -->
+                        <a href="#" class="link-card youtube" data-platform="youtube">
+                            <div class="link-icon">
+                                <i class="fab fa-youtube"></i>
+                            </div>
+                            <div class="link-content">
+                                <h3>YouTube</h3>
+                                <p>Vídeos de corridas e aventuras</p>
+                            </div>
+                        </a>
+
+                        <!-- Instagram -->
+                        <a href="#" class="link-card instagram" data-platform="instagram">
+                            <div class="link-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="link-content">
+                                <h3>Instagram</h3>
+                                <p>Fotos e stories do dia a dia</p>
+                            </div>
+                        </a>
+
+                        <!-- TikTok -->
+                        <a href="#" class="link-card tiktok" data-platform="tiktok">
+                            <div class="link-icon">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                            <div class="link-content">
+                                <h3>TikTok</h3>
+                                <p>Vídeos curtos e manobras</p>
+                            </div>
+                        </a>
+
+                        <!-- Discord -->
+                        <a href="#" class="link-card discord" data-platform="discord">
+                            <div class="link-icon">
+                                <i class="fab fa-discord"></i>
+                            </div>
+                            <div class="link-content">
+                                <h3>Discord</h3>
+                                <p>Comunidade e chat</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-info">
+                    <p>&copy; 2024 Murilo Rezende</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Coluna Direita - Carrossel -->
+        <div class="right-panel">
+            <div class="carousel-container">
+                <div class="carousel-slides">
+                    <div class="carousel-slide active">
+                        <img src="imagens/murilo-saltando.jpg" alt="Murilo Rezende saltando na pista" class="carousel-img">
+                        <div class="carousel-overlay">
+                            <h3>Em ação na pista</h3>
+                            <p>Adrenalina pura sobre duas rodas</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="imagens/murilo-com-moto.jpg" alt="Murilo Rezende com moto Kawasaki" class="carousel-img">
+                        <div class="carousel-overlay">
+                            <h3>Preparado para a corrida</h3>
+                            <p>Foco e determinação</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="imagens/murilo-fazendo-curva.jpg" alt="Murilo Rezende fazendo curva" class="carousel-img">
+                        <div class="carousel-overlay">
+                            <h3>Controle total</h3>
+                            <p>Precisão em cada movimento</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="imagens/murilo-na-terra.jpg" alt="Murilo Rezende na pista de terra" class="carousel-img">
+                        <div class="carousel-overlay">
+                            <h3>Velocidade máxima</h3>
+                            <p>Superando todos os limites</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Indicadores do carrossel -->
+                <div class="carousel-indicators">
+                    <span class="indicator active" data-slide="0"></span>
+                    <span class="indicator" data-slide="1"></span>
+                    <span class="indicator" data-slide="2"></span>
+                    <span class="indicator" data-slide="3"></span>
+                </div>
+
+                <!-- Controles do carrossel -->
+                <button class="carousel-btn prev-btn" id="prevBtn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-btn next-btn" id="nextBtn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
